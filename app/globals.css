@@ -1,0 +1,125 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  
+  /* Calm, accessible healthcare color palette */
+  
+  /* Primary: Soft teal for trust and calm */
+  --color-primary: #0d9488;
+  --color-primary-foreground: #ffffff;
+  
+  /* Accent: Warm coral for important actions */
+  --color-accent-primary: #ec4899;
+  --color-accent-secondary: #f59e0b;
+  
+  /* Neutrals */
+  --color-background: #ffffff;
+  --color-foreground: #1e293b;
+  --color-muted: #f1f5f9;
+  --color-muted-foreground: #64748b;
+  --color-card: #ffffff;
+  --color-card-foreground: #1e293b;
+  
+  /* Borders */
+  --color-border: #e2e8f0;
+  --color-input: #e2e8f0;
+  
+  /* Interactive states */
+  --color-accent: #f0fdfa;
+  --color-accent-foreground: #0f766e;
+  
+  /* Semantic colors */
+  --color-destructive: #dc2626;
+  --color-destructive-foreground: #ffffff;
+  
+  /* Focus ring */
+  --color-ring: #0d9488;
+  
+  /* Corner radius */
+  --radius: 0.75rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  @theme inline {
+    --color-background: #0f172a;
+    --color-foreground: #f1f5f9;
+    --color-muted: #1e293b;
+    --color-muted-foreground: #94a3b8;
+    --color-card: #1e293b;
+    --color-card-foreground: #f1f5f9;
+    --color-border: #334155;
+    --color-input: #334155;
+    --color-accent: #0f766e;
+    --color-accent-foreground: #ccfbf1;
+    --color-primary: #14b8a6;
+    --color-ring: #14b8a6;
+  }
+}
+
+/* High contrast mode support */
+[data-theme='high-contrast'] {
+  --color-background: #ffffff;
+  --color-foreground: #000000;
+  --color-primary: #0066cc;
+  --color-border: #000000;
+  --color-muted: #e5e5e5;
+  --color-muted-foreground: #000000;
+}
+
+[data-theme='high-contrast-dark'] {
+  --color-background: #000000;
+  --color-foreground: #ffffff;
+  --color-primary: #66b3ff;
+  --color-border: #ffffff;
+  --color-muted: #1a1a1a;
+  --color-muted-foreground: #ffffff;
+}
+
+/* Reduce motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Base styles */
+body {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Ensure good focus visibility */
+:focus-visible {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 2px;
+}
+
+/* Skip to main content link for screen readers */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.sr-only:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: 0.5rem 1rem;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
