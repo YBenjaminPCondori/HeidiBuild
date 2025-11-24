@@ -1,0 +1,13 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_not-found/page.js")
+R.c("server/chunks/ssr/[root-of-the-server]__6ced5ac3._.js")
+R.c("server/chunks/ssr/02f1d_next_dist_806aa309._.js")
+R.c("server/chunks/ssr/02f1d_next_dist_esm_build_templates_app-page_0d3e5ede.js")
+R.c("server/chunks/ssr/[root-of-the-server]__d0c6a624._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__c681768b._.js")
+R.c("server/chunks/ssr/02f1d_next_dist_5d213aa7._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__d5d7dbd6._.js")
+R.c("server/chunks/ssr/02f1d_next_dist_client_components_7adfc201._.js")
+R.c("server/chunks/ssr/02f1d_next_dist_client_components_builtin_forbidden_8045e425.js")
+R.c("server/chunks/ssr/7889e_Hackathon_HeidiBuild__next-internal_server_app__not-found_page_actions_383f02b4.js")
+R.m(34552)
+module.exports=R.m(34552).exports

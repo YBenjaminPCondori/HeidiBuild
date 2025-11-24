@@ -1,0 +1,13 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/heidi/ask/route": "/api/heidi/ask",
+  "/chat/page": "/chat",
+  "/dashboard/page": "/dashboard",
+  "/login/page": "/login",
+  "/medications/page": "/medications",
+  "/page": "/",
+  "/settings/page": "/settings",
+  "/signup/page": "/signup",
+  "/timeline/page": "/timeline"
+}
